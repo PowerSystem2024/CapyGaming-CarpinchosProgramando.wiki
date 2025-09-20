@@ -1,18 +1,10 @@
-# Sidebar for CapyGaming Wiki
-## CapyGaming Documentation
-- [Introducción](#introducción)
-- [Tecnologías Utilizadas](#tecnologías-utilizadas)
-- [Estructura del Proyecto](#estructura-del-proyecto)
-- [Sistema de Componentes](#sistema-de-componentes)
-- [Diagrama de Flujo](#diagrama-de-flujo)
-- [Guía para Desarrolladores](#guía-para-desarrolladores)
-- [Guía de Contribuciones](#guía-de-contribuciones)
-- [Asignaciones de Responsabilidades](#asignaciones-de-responsabilidades)
+# Navegación de la Wiki
 
-
-## 📂 Subtemas Relevantes
-- Arquitectura
-  - [Frontend](#frontend)
-  - [Backend](#backend)
-- [Base de Datos](#base-de-datos)
-- [Integración MercadoPago](#integración-mercadopago)
+- [🏠 Home](./Home.md)
+- [🧑‍💻 Asignaciones de Responsabilidades](./Asignaciones-de-Responsabilidades.md)
+- [📊 Diagramas de Flujo](./Diagramas-de-Flujo.md)
+- [📂 Estructura del Proyecto](./Estructura-del-Proyecto.md)
+- [🛠️ Guía para Desarrolladores](./Guía-para-Desarrolladores.md)
+- [🤝 Guía de Contribuciones](./Guía-de-Contribuciones.md)
+- [🧩 Sistema de Componentes](./Sistema-de-Componentes.md)
+- [💻 Tecnologías Utilizadas](./Tecnologias-Utilizadas.md)
