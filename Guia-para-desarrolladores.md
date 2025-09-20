@@ -4,11 +4,11 @@ Esta sección explica cómo configurar el entorno de desarrollo, instalar las de
 ### Requisitos Previos
 Antes de comenzar, asegúrate de tener los siguientes requisitos instalados en tu máquina:  
 
-Node.js (v16 o superior)   🔗 [Descargar Node.js](https://nodejs.org/)
-npm (v8 o superior): Instalado junto con Node.js.
-PostgreSQL (v14 o superior)   🔗 [Descargar PostgreSQL](https://www.postgresql.org/download/)
-Git   🔗 [Descargar Git](https://git-scm.com/)
-Navegador web recomendado: Google Chrome o Firefox.
+Node.js (v16 o superior)   🔗 [Descargar Node.js](https://nodejs.org/)  
+npm (v8 o superior): Instalado junto con Node.js.  
+PostgreSQL (v14 o superior)   🔗 [Descargar PostgreSQL](https://www.postgresql.org/download/)  
+Git   🔗 [Descargar Git](https://git-scm.com/)  
+Navegador web recomendado: Google Chrome o Firefox.  
 
 ### Configuración del Entorno  
 1. Clonar el Repositorio Para obtener el código fuente, ejecuta lo siguiente en tu terminal:
@@ -98,7 +98,7 @@ Endpoints Disponibles:
 
 Validar la Base de Datos Usa PostgreSQL para verificar las tablas creadas:
 
-      \c capygaming_db
+      \c capygaming
       SELECT * FROM productos;
       SELECT * FROM usuarios;
 
