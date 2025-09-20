@@ -33,7 +33,7 @@ frontend/
 <br>├── package.json           # Dependencias y configuraciones
 <br>├── vite.config.js         # Configuración de Vite
 
-## Subdirectorios Clave  
+### Subdirectorios Clave Frontend
 **components/** – Contiene los componentes Vue reutilizables.  
 Ejemplo: NavBar.vue, Footer.vue, Carrito.vue, Modal.vue.  
 **router/** – Define las rutas de navegación (por ejemplo: /home, /productos, etc.).  
@@ -43,7 +43,7 @@ Un ejemplo de algunos componentes clave en la aplicación Frontend.
 ⚙️ Backend
 El backend contiene la lógica del servidor, la API y la interacción con la base de datos PostgreSQL.
 
-📂 Estructura del Backend
+### 📂 Estructura del Backend
 
 
 backend/
@@ -56,7 +56,7 @@ backend/
 ├── node_modules/          # Dependencias de Node.js
 ├── package.json           # Detalles y dependencias del backend
 
-## Subdirectorios Clave  
+### Subdirectorios Clave Backend   
 **bd/ (Base de Datos)**:  
 **pool.js**: Configura y gestiona la conexión a la base PostgreSQL.  
 **seedProducts.js**: Script usado para precargar productos en la base de datos durante el desarrollo.  
