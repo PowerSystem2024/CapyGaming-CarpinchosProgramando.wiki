@@ -1,10 +1,10 @@
-# Navegación de la Wiki
+# Navegación Wiki CapyGaming
 
-- [🏠 Home](./Home.md)
-- [🧑‍💻 Asignaciones de Responsabilidades](./Asignaciones-de-Responsabilidades.md)
-- [📊 Diagramas de Flujo](./Diagramas-de-Flujo.md)
-- [📂 Estructura del Proyecto](./Estructura-del-Proyecto.md)
-- [🛠️ Guía para Desarrolladores](./Guía-para-Desarrolladores.md)
-- [🤝 Guía de Contribuciones](./Guía-de-Contribuciones.md)
-- [🧩 Sistema de Componentes](./Sistema-de-Componentes.md)
-- [💻 Tecnologías Utilizadas](./Tecnologias-Utilizadas.md)
+- [🏠 Home](https://github.com/PowerSystem2024/CapyGaming-CarpinchosProgramando/wiki/Home)
+- [🧑‍💻 Asignaciones de Responsabilidades](https://github.com/PowerSystem2024/CapyGaming-CarpinchosProgramando/wiki/Asignaciones-de-Responsabilidades)
+- [📊 Diagramas de Flujo](https://github.com/PowerSystem2024/CapyGaming-CarpinchosProgramando/wiki/Diagramas-de-Flujo)
+- [📂 Estructura del Proyecto](https://github.com/PowerSystem2024/CapyGaming-CarpinchosProgramando/wiki/Estructura-del-Proyecto)
+- [🛠️ Guía para Desarrolladores](https://github.com/PowerSystem2024/CapyGaming-CarpinchosProgramando/wiki/Guía-para-Desarrolladores)
+- [🤝 Guía de Contribuciones](https://github.com/PowerSystem2024/CapyGaming-CarpinchosProgramando/wiki/Guía-de-Contribuciones)
+- [🧩 Sistema de Componentes](https://github.com/PowerSystem2024/CapyGaming-CarpinchosProgramando/wiki/Sistema-de-Componentes)
+- [💻 Tecnologías Utilizadas](https://github.com/PowerSystem2024/CapyGaming-CarpinchosProgramando/wiki/Tecnologías-Utilizadas)
