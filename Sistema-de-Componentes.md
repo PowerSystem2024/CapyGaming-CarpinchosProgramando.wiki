@@ -10,12 +10,12 @@ frontend/src/components/
 <br>├── CheckoutForm.vue         # Formulario final de compra.
 <br>├── Home.vue                 # Página principal de la tienda.
 <br>├── NavBar.vue               # Barra de navegación superior.
-<br>├── productos.vue            # Vista de catálogo de productos.
-<br>├── exploradorCategorias.vue # Menú lateral para explorar categorías.
-<br>├── footerPag.vue            # Footer con enlaces e información extra.
-<br>├── registro.vue             # Formulario de registro de usuarios.
-<br>├── inicioSesion.vue         # Formulario de login.
-<br>├── terminosYCondiciones.vue # Modal para políticas legales.
+<br>├── Productos.vue            # Vista de catálogo de productos.
+<br>├── ExploradorCategorias.vue # Menú lateral para explorar categorías.
+<br>├── FooterPag.vue            # Footer con enlaces e información extra.
+<br>├── Registro.vue             # Formulario de registro de usuarios.
+<br>├── InicioSesion.vue         # Formulario de login.
+<br>├── TerminosYCondiciones.vue # Modal para políticas legales.
 
 Nota: Los componentes están diseñados para ser reutilizables y están encapsulados para funcionar de manera independiente.
 
@@ -23,7 +23,7 @@ Nota: Los componentes están diseñados para ser reutilizables y están encapsul
 **1. NavBar.vue**  
 El Header/Barra de Navegación permite al usuario moverse fácilmente por las páginas y buscar productos.  
 
-Características:
+🔧 Características:
 
 * Simple y accesible.  
 * Incluye un cuadro de búsqueda.  
@@ -38,16 +38,16 @@ Elementos que contiene:
 * Categorías con acceso directo.  
 * Sección promocional rotativa (carousel).  
 
-**3. productos.vue**  
+**3. Productos.vue**  
 Es el catálogo central donde se muestran los productos de la tienda. Este componente es dinámico y funcional.
 
-Características:
+🔧 Características:
 
 * Visualización limpia en formato grid.  
 * Botones para agregar productos al carrito.  
 * Stock disponible y precio con detalle claro.  
 
-productos.vue
+Productos.vue
 <br>├── producto-card (rendereo por producto)
 <br>│     ├── nombre
 <br>│     ├── precio
@@ -58,16 +58,16 @@ productos.vue
 **4. CarritoModalPreview.vue**  
 El modal del carrito es una ventana emergente que permite gestionar todos los productos seleccionados antes de proceder al pago.
 
-Características:
+🔧 Características:
 
 * Lista dinámica de productos agregados.  
 * Posibilidad de agregar/eliminar cantidades por producto.  
 * Botón directo para proceder al checkout.  
 
-**5. exploradorCategorias.vue**  
+**5. ExploradorCategorias.vue**  
 El menú lateral de categorías permite a los usuarios filtrar los productos según tipos como Notebooks, Procesadores, Memorias, y más.
 
-Características:
+🔧 Características:
 
 **Jerarquía con opciones principales y subcategorías.**
 **Selección dinámica para organizar los resultados.**
@@ -75,7 +75,7 @@ Características:
 **6. CheckoutForm.vue**  
 El formulario de finalización de compra recopila información clave para validar el pedido y realizar el pago.
 
-Características:
+🔧 Características:
 
 **Recopila nombre, apellido, dirección y medios de pago.**
 **Integración de pago con MercadoPago.**
