@@ -89,7 +89,7 @@ El backend genera y retorna un token JWT (JSON Web Token) si las credenciales so
 
 **Diagrama del Flujo de Autenticación**:  Proceso de registro, validación y autenticación utilizando JWT.
 
-![Inicio de Sesión y Registro](https://raw.githubusercontent.com/MerAtim/CuartoSemestreUTN/main/Assets/Inicio%20de%20Sesión%20y%20Registro.png)
+![Inicio de Sesión y Registro](https://raw.githack.com/MerAtim/CuartoSemestreUTN/main/Assets/Inicio%20de%20Sesión%20y%20Registro.png)
 
 **Casos Clave**:
 
