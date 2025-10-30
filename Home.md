@@ -1,8 +1,8 @@
-![Wiki CapyGaming](https://raw.githubusercontent.com/MerAtim/CuartoSemestreUTN/main/Assets/CapyGamingWiki.png)
+![Wiki CapyGaming](https://raw.githack.com/MerAtim/CuartoSemestreUTN/main/Assets/CapyGamingWiki.png)
 
 ## 1. Introducción
 
-### ![Mini Capy](https://raw.githubusercontent.com/MerAtim/CuartoSemestreUTN/main/Assets/TinyCapy.png)   **¿Qué es CapyGaming?**
+### ![Mini Capy](https://raw.githack.com/MerAtim/CuartoSemestreUTN/main/Assets/TinyCapy.png)   **¿Qué es CapyGaming?**
 
 CapyGaming es una tienda online dedicada exclusivamente al mundo gamer. Nuestro propósito principal es ofrecer lo último en tecnología y hardware para jugadores en un entorno seguro, rápido y amigable.
 
