@@ -6,7 +6,8 @@ En CapyGaming, los flujos principales reflejan cómo interactúan los usuarios c
 El flujo de un usuario típico al utilizar la aplicación incluye los siguientes pasos:
 
 
-![Usuario](https://raw.githubusercontent.com/MerAtim/CuartoSemestreUTN/main/Assets/Usuario.png)  
+![Usuario](https://raw.githack.com/MerAtim/CuartoSemestreUTN/main/Assets/Usuario.png)
+
 
 
 1. Explorar la página de Home.  
@@ -29,7 +30,8 @@ El componente frontend (realizado con Vue.js) depende del backend (Node.js + Exp
 
 **Diagrama del Flujo Técnico:**  
 
-![Interacción Frontend-Backend](https://raw.githubusercontent.com/MerAtim/CuartoSemestreUTN/main/Assets/Interacción%20FrontendBackend.png)
+![Interacción Frontend-Backend](https://raw.githack.com/MerAtim/CuartoSemestreUTN/main/Assets/Interacción%20FrontendBackend.png)
+
 
 **Leyenda del flujo**:  
 
@@ -49,7 +51,7 @@ Cuando el usuario termina la selección, el carrito se envía al backend para ge
 
 **Diagrama del Flujo del Carrito**:  Funcionamiento del carrito de compras desde el frontend hasta el backend.  
 
-![Carrito de Compras](https://raw.githubusercontent.com/MerAtim/CuartoSemestreUTN/main/Assets/Carrito%20de%20Compras.png)
+![Carrito de Compras](https://raw.githack.com/MerAtim/CuartoSemestreUTN/main/Assets/Carrito%20de%20Compras.png)
 
 Todos los cambios en el carrito (agregar/eliminar productos) son reflejados instantáneamente gracias a la reactividad de Vue.js, actualizando los estados en tiempo real.
 
