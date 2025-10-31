@@ -8,101 +8,129 @@ A continuación, presentamos el desglose detallado de cada parte del proyecto:
 
 ### El proyecto está organizado en los principales directorios y archivos:
 
+
 CapyGaming/
-<br>├── backend/               # Lógica del servidor y base de datos
-<br>├── frontend/              # Interface de usuario y experiencia del cliente
-<br>├── README.md              # Documentación del proyecto
-<br>└── Diagrama de flujo/     # Diagramas y mapas del proyecto
+ <br>├── backend/ 
+ <br>│ ├── bd/ 
+ <br>│ │ ├── pool.js # Conexión a PostgreSQL 
+ <br>│ │ ├── productsData.js # Datos iniciales de productos 
+ <br>│ │ └── seedProducts.js # Seed para poblar BD 
+ <br>│ ├── controllers/ 
+ <br>│ │   ├── authController.js # Lógica autenticación 
+ <br>│ │   ├── mercadopagoController.js # Integración MercadoPago 
+ <br>│ │   ├── orderController.js # Gestión de pedidos 
+ <br>│ │   ├── productController.js # CRUD productos 
+ <br>│ │   └── userController.js # Gestión de usuarios 
+ <br>│ ├── middleware/ 
+ <br>│ │   ├── auth.js # Verificación JWT 
+ <br>│ │   ├── mercadopagoValidation.js # Validación pagos 
+ <br>│ │   ├── validation.js # Validación datos 
+ <br>│ │   └── webhookSecurity.js # Seguridad webhooks 
+ <br>│ ├── routes/ 
+ <br>│ │   ── authRoutes.js # Rutas autenticación 
+ <br>│ │  ├── mercadopagoRoutes.js # Rutas pagos 
+ <br>│ │  ├── orderRoutes.js # Rutas pedidos 
+ <br>│ │  ├── productRoutes.js # Rutas productos 
+ <br>│ │  └── userRoutes.js # Rutas usuarios 
+ <br>│ ├── services/ 
+ <br>│ │   ├── mercadopagoService.js # Servicios MercadoPago 
+ <br>│ │  ├── orderService.js # Servicios pedidos 
+ <br>│ │  └── userService.js # Servicios usuarios 
+ <br>│ ├── server.js # Servidor Express 
+ <br>│ ├── initDB.js # Inicialización BD 
+ <br>│ └── package.json 
+ <br>│ │
+ <br>│ ├── frontend/ 
+ <br>│ ├── public/ 
+ <br>│ │   └── logos/ # Logos de marcas 
+ <br>│ ├── src/ 
+ <br>│ │   ├── api/ 
+ <br>│ │   │ └── apiClient.js # Cliente Axios configurado 
+ <br>│ │   ├── assets/ 
+ <br>│ │   │   ├── styles/ 
+ <br>│ │   │   │ └── base.css # Variables CSS globales 
+ <br>│ │   │   └── IconosNavBarFooter/ # Iconos e imágenes 
+ <br>│ │   ├── components/ # 34 componentes Vue 
+ <br>│ │   │   ├── AuthModal.vue # Modal autenticación 
+ <br>│ │   │   ├── Carrito.vue # Página carrito 
+ <br>│ │   │   ├── CarritoModal.vue # Modal carrito 
+ <br>│ │   │   ├── CarritoModalPreview.vue # Preview carrito 
+ <br>│ │   │   ├── CatalogoCategoria.vue # Catálogo por categoría 
+ <br>│ │   │   ├── CheckoutForm.vue # Formulario checkout 
+ <br>│ │   │   ├── Contacto.vue # Página contacto 
+ <br>│ │   │   ├── ContactoForm.vue # Formulario contacto 
+ <br>│ │   │   ├── DetallePedido.vue # Detalle de pedido 
+ <br>│ │   │   ├── Dropdown.vue # Dropdown genérico 
+ <br>│ │   │   ├── FooterPag.vue # Footer 
+ <br>│ │   │   ├── Home.vue # Página principal 
+ <br>│ │   │   ├── InicioSesion.vue # Login 
+ <br>│ │   │   ├── Marcas.vue # Carrusel marcas 
+ <br>│ │   │   ├── MisPedidos.vue # Historial pedidos 
+ <br>│ │   │   ├── Modal.vue # Modal genérico 
+ <br>│ │   │   ├── NavBar.vue # Barra navegación 
+ <br>│ │   │   ├── NotFound.vue # Error 404 
+ <br>│ │   │   ├── Ofertas.vue # Página ofertas 
+ <br>│ │   │   ├── PaymentFailure.vue # Pago fallido 
+ <br>│ │   │   ├── PaymentModal.vue # Modal pago MercadoPago 
+ <br>│ │   │   ├── PaymentPending.vue # Pago pendiente 
+ <br>│ │   │   ├── PaymentSuccess.vue # Pago exitoso 
+ <br>│ │   │   ├── Perfil.vue # Perfil usuario 
+ <br>│ │   │   ├── PreguntasFrecuentes.vue # FAQ 
+ <br>│ │   │   ├── ProductCard.vue # Tarjeta producto 
+ <br>│ │   │   ├── ProductoDetalle.vue # Detalle producto 
+ <br>│ │   │   ├── QuienesSomos.vue # Sobre nosotros 
+ <br>│ │   │   ├── RecuperarContra.vue # Recuperar contraseña 
+ <br>│ │   │   ├── Registro.vue # Registro usuario 
+ <br>│ │   │   ├── RestablecerContra.vue # Restablecer contraseña 
+ <br>│ │   │   ├── ResultadosPage.vue # Resultados búsqueda 
+ <br>│ │   │   └── TerminosCondiciones.vue # Términos legales 
+ <br>│ │   ├── composables/ 
+ <br>│ │   │   ├── ultimoProducto.js # Estado último producto 
+ <br>│ │   │   ├── useAuth.js # Hook autenticación 
+ <br>│ │   │   └── usePayment.js # Hook pagos 
+ <br>│ │   ├── router/ 
+ <br>│ │   │   └── index.js # Vue Router config 
+ <br>│ │   ├── services/ 
+ <br>│ │   │   ├── authService.js # API autenticación 
+ <br>│ │   │   ├── mercadopagoClient.js # API MercadoPago 
+ <br>│ │   │   ├── orderService.js # API pedidos 
+ <br>│ │   │   └── userService.js # API usuarios 
+ <br>│ │   ├── utils/ 
+ <br>│ │   │   ├── cartUtils.js # Utilidades carrito 
+ <br>│ │   │   └── recentlyViewedUtils.js # Productos vistos 
+ <br>│ │   ├── App.vue # Componente raíz 
+ <br>│ │   └── main.js # Entry point 
+ <br>│ ├── index.html 
+ <br>│ ├── package.json 
+ <br>│ └── vite.config.js 
+ <br>│ ├── testing/ # Scripts de testing 
+ <br>├── .env.example # Variables de entorno 
+ <br>├── docker-compose.yml # Configuración Docker 
+ <br>├── render.yaml # Deploy Render 
+ <br>└── README.md
+
+## Flujo de Datos
+
+Usuario → Frontend (Vue) → apiClient (Axios) → Backend (Express) → PostgreSQL ↓ MercadoPago API
+
+## Tecnologías por Capa
 
 ### Frontend
-El directorio frontend contiene el diseño, componentes y lógica relacionados con la interfaz de usuario (UI). Todo el contenido visible del e-commerce se encuentra aquí.
+- **Framework**: Vue 3 (Composition API + Options API)
+- **Build**: Vite
+- **HTTP Client**: Axios
+- **Routing**: Vue Router 4
+- **Estilos**: CSS puro con variables CSS
 
-### Estructura del Frontend
+### Backend
+- **Runtime**: Node.js
+- **Framework**: Express.js
+- **Base de Datos**: PostgreSQL
+- **ORM**: SQL nativo con node-postgres
+- **Autenticación**: JWT + bcrypt
+- **Pagos**: MercadoPago SDK
 
-frontend/
-<br>├── public/                # Archivos estáticos como iconos y favicons
-<br>├── src/                   # Carpeta principal de la app
-<br>│    ├── assets/            # Recursos (imágenes, estilos, fuentes)
-<br>│    ├── components/        # Componentes reutilizables de la UI
-<br>│    ├── composables/       # Hooks y lógica reutilizable
-<br>│    ├── utils/             # Funciones auxiliares (helpers)
-<br>│    ├── router/            # Configuración de rutas (Vue Router)
-<br>│    ├── App.vue            # Componente raíz de la aplicación
-<br>│    ├── main.js            # Archivo de entrada para la aplicación
-<br>├── index.html             # HTML base de toda la aplicación
-<br>├── package.json           # Dependencias y configuraciones
-<br>├── vite.config.js         # Configuración de Vite
-
-### Subdirectorios Clave Frontend
-**components/** – Contiene los componentes Vue reutilizables.  
-Ejemplo: NavBar.vue, Footer.vue, Carrito.vue, Modal.vue.  
-**router/** – Define las rutas de navegación (por ejemplo: /home, /productos, etc.).  
-**assets/** – Imágenes y estilos que dan vida al diseño visual (colores gamer, logotipos, iconos, etc.).  
-Un ejemplo de algunos componentes clave en la aplicación Frontend.
-
-⚙️ Backend
-El backend contiene la lógica del servidor, la API y la interacción con la base de datos PostgreSQL.
-
-### 📂 Estructura del Backend
-
-
-backend/
-├── bd/                    # Gestión y configuración de la base de datos
-│   ├── pool.js            # Configuración de conexión a la base
-│   ├── seedProducts.js    # Script para inicializar la base de datos
-├── routes/                # Rutas API (endpoints RESTful)
-├── controllers/           # Lógica de negocio de cada endpoint
-├── middlewares/           # Validaciones y lógica de seguridad
-├── node_modules/          # Dependencias de Node.js
-├── package.json           # Detalles y dependencias del backend
-
-### Subdirectorios Clave Backend   
-**bd/ (Base de Datos)**:  
-**pool.js**: Configura y gestiona la conexión a la base PostgreSQL.  
-**seedProducts.js**: Script usado para precargar productos en la base de datos durante el desarrollo.  
-**routes/**: Define los endpoints de la API que conecta con el frontend.  
-
-Ejemplo:  
-GET /productos: Devuelve el listado de productos.  
-POST /usuarios/registro: Registra a un nuevo usuario.  
-controllers/: Contiene la lógica para procesar solicitudes, manejar datos, y retornarlos al frontend.  
-Ejemplo:
-  
-    
-    const getProductos = async (req, res) => {
-      try {
-        const result = await pool.query('SELECT * FROM productos');
-        res.json(result.rows);
-    }
-    const getProductos = async (req, res) => {
-    try {
-        const result = await pool.query('SELECT * FROM productos');
-        res.json(result.rows);
-    } catch (error) {
-        res.status(500).json({ error: 'Error al obtener productos' });
-    }
-    }; catch (error) {
-        res.status(500).json({ error: 'Error al obtener productos' });
-     }
-    };
-  
-
-### Interacción Frontend y Backend
-La comunicación entre el cliente (frontend) y el servidor (backend) es clave para el funcionamiento del proyecto. Utilizamos axios para realizar las solicitudes del lado cliente, y la API del backend gestiona las respuestas, asegurando que los datos fluyan correctamente.
-
-### Flujos Principales
-* Flujo de Productos:  
-  El frontend solicita el catálogo a través del endpoint /productos.  
-  El backend consulta la base de datos PostgreSQL y retorna la información al cliente.  
-  El frontend renderiza dinámicamente los productos, incluyendo precio, stock y descripción.  
-  La interacción de usuario con el flujo de productos.
-* Flujo de Compras (Carrito):
-  El usuario agrega productos al carrito desde el frontend.
-  El carrito mantiene los productos seleccionados y muestra el total.
-  Cuando el usuario procede al pago, el backend valida los productos, confirma el stock y crea un registro en la base de datos.
-### Resumen Visual
-**Nuestra estructura bien organizada garantiza:**
-
-🚀 Desarrollo fácil y colaborativo.  
-👉 Una clara separación entre frontend, backend y base de datos.  
-✨ Escalabilidad y modularidad para futuras mejoras o integraciones.  
+### Infraestructura
+- **Deployment**: Render.com
+- **Containerización**: Docker (opcional)
+- **CI/CD**: GitHub Actions (futuro)
