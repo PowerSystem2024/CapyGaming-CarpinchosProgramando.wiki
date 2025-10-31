@@ -1,111 +1,269 @@
 ![Joystick](https://raw.githubusercontent.com/MerAtim/CuartoSemestreUTN/main/Assets/joystick.png)  
-## 2. Tecnologías Utilizadas   
-CapyGaming ha sido desarrollado con un stack tecnológico moderno para garantizar un rendimiento óptimo, una experiencia de usuario fluida, y una infraestructura sólida tanto en el frontend como en el backend.
+<html>
+<body>
+<!--StartFragment--><pre style="overflow-x: auto; max-width: 100%; white-space: pre; padding: 8px; border-radius: 4px; margin: 8px 0px; box-sizing: border-box; color: rgb(204, 204, 204); font-size: 13px; font-style: normal; font-variant-ligatures: normal; font-variant-caps: normal; font-weight: 400; letter-spacing: normal; orphans: 2; text-align: start; text-indent: 0px; text-transform: none; widows: 2; word-spacing: 0px; -webkit-text-stroke-width: 0px; background-color: rgb(34, 37, 42); text-decoration-thickness: initial; text-decoration-style: initial; text-decoration-color: initial;"><code class="language-markdown" style="font-family: Consolas, &quot;Courier New&quot;, monospace, Montserrat; color: rgb(215, 186, 125); background-color: rgba(255, 255, 255, 0.1); padding: 2px 4px; border-radius: 3px; font-size: 14px; word-break: break-word;"># Tecnologías Utilizadas
 
-### Frontend
-Para la construcción de la interfaz de usuario (UI) utilizamos tecnologías modernas que garantizan diseño, interactividad y desarrollo eficiente:
+## Stack Tecnológico Completo
 
-<img src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/html5/html5-original.svg" alt="HTML5" width="50" height="50"/> <br>
-HTML5: Base estructural de la web, utilizada para definir los elementos visibles en la aplicación.  
-<br><img src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/css3/css3-original.svg" alt="CSS3" width="50" height="50"/> <br>
-CSS3: Estilo y diseño visual del proyecto, con un enfoque en una estética gamer moderna.  
-<br><img src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/javascript/javascript-original.svg" alt="JavaScript" width="50" height="50"/> <br>
-JavaScript (ES6+): Lenguaje dinámico para agregar interactividad y funcionalidades avanzadas al frontend.  
-<br><img src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/vuejs/vuejs-original.svg" alt="Vue.js" width="50" height="50"/> <br>
-Vue.js: Framework progresivo usado para construir interfaces dinámicas y reactivas. Vue.js simplifica la gestión del estado y la composición modular con componentes reutilizables. <br>
-<br><img src="https://vitejs.dev/logo.svg" alt="Vite" width="50" height="50"/> <br>
-Vite: Herramienta de construcción y desarrollo ultrarrápida, utilizada para levantar el proyecto y mantener un entorno de desarrollo ágil y moderno.
-Estructura del Frontend  
+CapyGaming está construido con tecnologías modernas y robustas para garantizar rendimiento, escalabilidad y mantenibilidad.
 
-### El frontend sigue una arquitectura basada en componentes para maximizar la reutilización y organización del código:
+---
 
-frontend/
-<br>├── public/                # Archivos estáticos
-<br>├── src/
-<br>│    ├── assets/            # Recursos (imágenes, estilos, fuentes)
-<br>│    ├── components/        # Componentes reutilizables de Vue.js
-<br>│    ├── composables/       # Lógica reutilizable (hooks)
-<br>│    ├── router/            # Configuración de rutas
-<br>│    ├── utils/             # Utilidades y funciones auxiliares
+## Frontend
 
-### Backend
-El backend utiliza herramientas robustas y escalables para garantizar que la aplicación sea rápida y confiable, mientras maneja las solicitudes API y la base de datos.
+### Framework Principal
+- **Vue.js 3.4+**
+  - Framework progresivo de JavaScript
+  - Composition API y Options API
+  - Reactividad declarativa
+  - Virtual DOM optimizado
+  - [Documentación oficial](https://vuejs.org/)
 
-**Tecnologías Principales**:<br>
-<br><img src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/nodejs/nodejs-original.svg" alt="Node.js" width="50" height="50"/><br>
-**Node.js**: Entorno de ejecución del lado del servidor que facilita el manejo de múltiples conexiones simultáneas.<br>
-<br><img src="https://upload.wikimedia.org/wikipedia/commons/6/64/Expressjs.png" alt="Express.js" width="50" height="50" style="filter: drop-shadow(0px 0px 50px yellow);"/><br>
-**Express.js**: Framework web minimalista para construcción de APIs RESTful en Node.js.<br>
-<br><img src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/postgresql/postgresql-original.svg" alt="PostgreSQL" width="50" height="50"/> <br>**PostgreSQL**: Base de datos relacional usada para guardar productos, usuarios, y transacciones de manera eficiente.
+### Build Tool
+- **Vite 5.0+**
+  - Build tool ultra-rápido
+  - Hot Module Replacement (HMR) instantáneo
+  - Optimización automática de código
+  - Tree-shaking incluido
+  - [Documentación oficial](https://vitejs.dev/)
 
-backend/
-<br>├── bd/                     # Configuración de la base de datos
-<br>│    ├── pool.js             # Archivo para gestionar la conexión a PostgreSQL
-<br>│    ├── seedProducts.js     # Script para inicializar la base de datos con datos de ejemplo
-<br>├── routes/                 # Rutas de la API (Endpoints)
-<br>├── controllers/            # Lógica para manejar las solicitudes
-<br>├── middlewares/            # Middlewares para validaciones y seguridad
+### Routing
+- **Vue Router 4**
+  - Enrutamiento SPA
+  - Navegación declarativa
+  - Guards de navegación
+  - Lazy loading de rutas
+  - [Documentación oficial](https://router.vuejs.org/)
 
-### Integraciones
-Para ampliar las funcionalidades del proyecto, integramos servicios externos:
+### HTTP Client
+- **Axios 1.6+**
+  - Cliente HTTP basado en promesas
+  - Interceptores de request/response
+  - Transformación automática de datos JSON
+  - Cancelación de requests
+  - [Documentación oficial](https://axios-http.com/)
 
-MercadoPago API: Sistema de pasarela de pagos que permite realizar transacciones seguras con tarjeta de crédito, débito, y otros métodos.
+### Estilos
+- **CSS3 Puro**
+  - Variables CSS personalizadas
+  - Flexbox y Grid
+  - Media queries para responsive
+  - Animaciones y transiciones
+  - Sin frameworks CSS (tailwind, bootstrap, etc.)
 
-Implementado en el frontend para pagos rápidos y seguros.
-Validación de transacciones y soporte para cuotas sin intereses.
-PostgreSQL:
+### State Management
+- **Composables Vue (Composition API)**
+  - Estado reactivo compartido
+  - Lógica reutilizable
+  - No usa Vuex/Pinia
+  - LocalStorage para persistencia de carrito
 
-Base de datos relacional para manejar entidades clave como:
-Productos: Nombre, precio, stock, categoría.
-Usuarios: Registro, credenciales de inicio de sesión.
-Pedidos: Historial de compras.
+---
 
-### Estilización
-El diseño visual y la experiencia de usuario son fundamentales en CapyGaming. Para mantener una interfaz moderna y relacionada al mundo gamer:
+## Backend
 
-CSS3: Personalizado para garantizar colores y estilos que se alinean con la temática (negro, naranja y azul oscuro).
-Iconos: Utilizamos bibliotecas de iconos modernos como Font Awesome para íconos funcionales en botones y menús.
-Paleta de colores gamer (con predominancia de tonos oscuros para reducir el brillo y realzar los productos):
-<br>🖤 Negro: (#1c1c1c) para fondos oscuros y mejores contrastes.
-<br>🧡 Naranja: (#f58d21) para destacar botones y elementos importantes.
-<br>💙 Azul Oscuro: (#475a96) en navegación lateral y superior.
+### Runtime
+- **Node.js 18+**
+  - Runtime JavaScript asíncrono
+  - Event-driven, non-blocking I/O
+  - NPM ecosystem
+  - [Documentación oficial](https://nodejs.org/)
 
-### Dependencias Principales
-Tanto el frontend como el backend utilizan librerías y herramientas esenciales para el desarrollo del proyecto. A continuación, se enumeran las dependencias más importantes y sus usos:
+### Framework Web
+- **Express.js 4.18+**
+  - Framework web minimalista
+  - Middleware system
+  - Routing robusto
+  - Compatible con PostgreSQL
+  - [Documentación oficial](https://expressjs.com/)
 
-**Frontend**
+### Base de Datos
+- **PostgreSQL 14+**
+  - Base de datos relacional
+  - ACID compliant
+  - Soporte JSON
+  - Consultas complejas con JOINs
+  - [Documentación oficial](https://www.postgresql.org/)
 
-| Dependencia | Uso |
-| :-- | :-- |
-| Vue.js | Desarrollo de componentes reactivos y dinámicos. |
-| Vue Router | Manejo de rutas en la aplicación. |
-| Axios | Realizar peticiones HTTP al backend. |
-| Vite | Construcción y servidor de desarrollo ultrarrápido. |
+### Database Driver
+- **node-postgres (pg) 8.11+**
+  - Driver nativo para PostgreSQL
+  - Connection pooling
+  - Prepared statements
+  - [Documentación oficial](https://node-postgres.com/)
 
-**Backend**
+### Autenticación
+- **jsonwebtoken (JWT) 9.0+**
+  - Autenticación stateless
+  - Tokens seguros y verificables
+  - Expiración automática
+  - [Documentación oficial](https://github.com/auth0/node-jsonwebtoken)
 
-| Dependencia | Uso |
-| :-- | :-- |
-| Express.js | Configuración de rutas y manejo de solicitudes. |
-| pg (PostgreSQL) | Comunicación directa con la base de datos. |
-| Cors | Manejo de las políticas de origen cruzado (CORS). |
+- **bcrypt 5.1+**
+  - Hashing de contraseñas
+  - Salting automático
+  - Protección contra rainbow tables
+  - [Documentación oficial](https://github.com/kelektiv/node.bcrypt.js)
 
-### Tecnologías Clave en Acción
-Esta combinación de tecnologías asegura que:
+### Pagos
+- **MercadoPago SDK 2.0+**
+  - Integración oficial de MercadoPago
+  - Payment Brick
+  - Webhooks
+  - Gestión de preferencias
+  - [Documentación oficial](https://www.mercadopago.com.ar/developers/es/docs)
 
-El usuario final tenga una experiencia fluida, rápida y atractiva (gracias a Vue.js y Vite).
-El administrador del sistema pueda mantener una base de datos organizada y escalable (gracias a PostgreSQL).
-La integración de pagos sea segura y confiable (gracias a MercadoPago).
+### Seguridad
+- **cors 2.8+**
+  - Control de CORS
+  - Configuración de origins permitidos
+  - [Documentación oficial](https://github.com/expressjs/cors)
 
-### Diagrama Simplificado del Flujo de Datos
-Aquí un esquema simplificado de cómo las tecnologías interactúan en CapyGaming:
+- **helmet 7.1+**
+  - Headers de seguridad HTTP
+  - Protección contra ataques comunes
+  - [Documentación oficial](https://helmetjs.github.io/)
 
-[Frontend (Vue.js <img src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/vuejs/vuejs-original.svg" alt="Vue.js" width="15" height="15"/>)] <----> [Backend API (Node.js <img src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/nodejs/nodejs-original.svg" alt="Node.js" width="15" height="15"/> ➕ Express.js <img src="https://upload.wikimedia.org/wikipedia/commons/6/64/Expressjs.png" alt="Express.js" width="15" height="15" style="filter: drop-shadow(0px 0px 50px yellow);"/>)] <----> [Base de Datos ( PostgreSQL <img src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/postgresql/postgresql-original.svg" alt="PostgreSQL" width="15" height="15"/>)]
+- **express-rate-limit 7.1+**
+  - Rate limiting
+  - Protección contra brute-force
+  - [Documentación oficial](https://github.com/express-rate-limit/express-rate-limit)
 
-### Flujo de CapyGaming
+### Validación
+- **express-validator 7.0+**
+  - Validación de inputs
+  - Sanitización de datos
+  - Mensajes de error personalizados
+  - [Documentación oficial](https://express-validator.github.io/)
 
-Los usuarios interactúan con la aplicación en el frontend.  
-El frontend se comunica con el backend para obtener datos de productos, guardar órdenes, o validar pagos.  
-El backend interactúa con la base de datos PostgreSQL para almacenar y recuperar información.  
+### Variables de Entorno
+- **dotenv 16.3+**
+  - Gestión de variables de entorno
+  - Archivos .env
+  - [Documentación oficial](https://github.com/motdotla/dotenv)
 
+---
 
+## DevOps y Herramientas
+
+### Control de Versiones
+- **Git**
+  - Sistema de control de versiones distribuido
+  - GitHub para hosting del repositorio
+  - [Documentación oficial](https://git-scm.com/)
+
+### Containerización (Opcional)
+- **Docker**
+  - Contenedores para PostgreSQL
+  - docker-compose.yml incluido
+  - Desarrollo consistente
+  - [Documentación oficial](https://www.docker.com/)
+
+### Tunneling (Desarrollo)
+- **ngrok**
+  - Exponer localhost a internet
+  - Testing de webhooks MercadoPago
+  - [Documentación oficial](https://ngrok.com/)
+
+### Deployment
+- **Render.com**
+  - Hosting para backend (Node.js)
+  - PostgreSQL managed database
+  - Frontend static site
+  - CI/CD automático desde GitHub
+  - [Documentación oficial](https://render.com/)
+
+### Package Manager
+- **npm 9+**
+  - Gestor de paquetes de Node.js
+  - Scripts de automatización
+  - Lockfile para dependencias
+  - [Documentación oficial](https://www.npmjs.com/)
+
+---
+
+## Arquitectura y Patrones
+
+### Arquitectura General
+- **Arquitectura de 3 capas**
+  - Presentación (Vue.js)
+  - Lógica de negocio (Express.js)
+  - Datos (PostgreSQL)
+
+### Patrones de Diseño
+- **MVC en Backend**
+  - Models: Queries SQL
+  - Views: JSON responses
+  - Controllers: Lógica de negocio
+
+- **Component-Based en Frontend**
+  - Componentes reutilizables
+  - Composables para lógica compartida
+  - Props y Events para comunicación
+
+- **RESTful API**
+  - Endpoints semánticos
+  - HTTP methods (GET, POST, PUT, DELETE)
+  - Status codes apropiados
+
+- **Service Layer**
+  - Separación de lógica de negocio
+  - Services reutilizables
+  - Desacoplamiento
+
+### Seguridad Implementada
+- Hashing de contraseñas (bcrypt)
+- Autenticación JWT
+- Validación de inputs (express-validator)
+- Headers de seguridad (helmet)
+- Rate limiting
+- CORS configurado
+- Prepared statements (prevención SQL injection)
+- Sanitización de datos
+
+---
+
+## Dependencias Principales
+
+### Frontend (package.json)
+```json
+{
+  "dependencies": {
+    "vue": "^3.4.0",
+    "vue-router": "^4.0.0",
+    "axios": "^1.6.0"
+  },
+  "devDependencies": {
+    "@vitejs/plugin-vue": "^5.0.0",
+    "vite": "^5.0.0"
+  }
+}
+</code></pre><h3 style="color: rgb(204, 204, 204); font-family: -apple-system, BlinkMacSystemFont, &quot;Segoe UI&quot;, Roboto, sans-serif; font-style: normal; font-variant-ligatures: normal; font-variant-caps: normal; letter-spacing: normal; orphans: 2; text-align: start; text-indent: 0px; text-transform: none; widows: 2; word-spacing: 0px; -webkit-text-stroke-width: 0px; white-space: normal; background-color: rgb(34, 37, 42); text-decoration-thickness: initial; text-decoration-style: initial; text-decoration-color: initial;">Backend (package.json)</h3><pre style="overflow-x: auto; max-width: 100%; white-space: pre; padding: 8px; border-radius: 4px; margin: 8px 0px; box-sizing: border-box; color: rgb(204, 204, 204); font-size: 13px; font-style: normal; font-variant-ligatures: normal; font-variant-caps: normal; font-weight: 400; letter-spacing: normal; orphans: 2; text-align: start; text-indent: 0px; text-transform: none; widows: 2; word-spacing: 0px; -webkit-text-stroke-width: 0px; background-color: rgb(34, 37, 42); text-decoration-thickness: initial; text-decoration-style: initial; text-decoration-color: initial;"><code class="language-json" style="font-family: Consolas, &quot;Courier New&quot;, monospace, Montserrat; color: rgb(215, 186, 125); background-color: rgba(255, 255, 255, 0.1); padding: 2px 4px; border-radius: 3px; font-size: 14px; word-break: break-word;">{
+  "dependencies": {
+    "express": "^4.18.0",
+    "pg": "^8.11.0",
+    "jsonwebtoken": "^9.0.0",
+    "bcrypt": "^5.1.0",
+    "mercadopago": "^2.0.0",
+    "cors": "^2.8.0",
+    "helmet": "^7.1.0",
+    "express-validator": "^7.0.0",
+    "express-rate-limit": "^7.1.0",
+    "dotenv": "^16.3.0"
+  },
+  "devDependencies": {
+    "nodemon": "^3.0.0"
+  }
+}
+</code></pre><hr style="color: rgb(204, 204, 204); font-family: -apple-system, BlinkMacSystemFont, &quot;Segoe UI&quot;, Roboto, sans-serif; font-size: 13px; font-style: normal; font-variant-ligatures: normal; font-variant-caps: normal; font-weight: 400; letter-spacing: normal; orphans: 2; text-align: start; text-indent: 0px; text-transform: none; widows: 2; word-spacing: 0px; -webkit-text-stroke-width: 0px; white-space: normal; background-color: rgb(34, 37, 42); text-decoration-thickness: initial; text-decoration-style: initial; text-decoration-color: initial;"><h2 style="color: rgb(204, 204, 204); font-family: -apple-system, BlinkMacSystemFont, &quot;Segoe UI&quot;, Roboto, sans-serif; font-style: normal; font-variant-ligatures: normal; font-variant-caps: normal; letter-spacing: normal; orphans: 2; text-align: start; text-indent: 0px; text-transform: none; widows: 2; word-spacing: 0px; -webkit-text-stroke-width: 0px; white-space: normal; background-color: rgb(34, 37, 42); text-decoration-thickness: initial; text-decoration-style: initial; text-decoration-color: initial;">Versiones Recomendadas</h2>
+Tecnología | Versión Mínima | Versión Recomendada
+-- | -- | --
+Node.js | 18.0.0 | 20.10.0 LTS
+npm | 9.0.0 | 10.2.0
+PostgreSQL | 14.0 | 16.1
+Vue.js | 3.4.0 | 3.4.21
+Express.js | 4.18.0 | 4.18.2
+
+<hr style="color: rgb(204, 204, 204); font-family: -apple-system, BlinkMacSystemFont, &quot;Segoe UI&quot;, Roboto, sans-serif; font-size: 13px; font-style: normal; font-variant-ligatures: normal; font-variant-caps: normal; font-weight: 400; letter-spacing: normal; orphans: 2; text-align: start; text-indent: 0px; text-transform: none; widows: 2; word-spacing: 0px; -webkit-text-stroke-width: 0px; white-space: normal; background-color: rgb(34, 37, 42); text-decoration-thickness: initial; text-decoration-style: initial; text-decoration-color: initial;"><h2 style="color: rgb(204, 204, 204); font-family: -apple-system, BlinkMacSystemFont, &quot;Segoe UI&quot;, Roboto, sans-serif; font-style: normal; font-variant-ligatures: normal; font-variant-caps: normal; letter-spacing: normal; orphans: 2; text-align: start; text-indent: 0px; text-transform: none; widows: 2; word-spacing: 0px; -webkit-text-stroke-width: 0px; white-space: normal; background-color: rgb(34, 37, 42); text-decoration-thickness: initial; text-decoration-style: initial; text-decoration-color: initial;">Licencias</h2><p style="display: inline; color: rgb(204, 204, 204); font-family: -apple-system, BlinkMacSystemFont, &quot;Segoe UI&quot;, Roboto, sans-serif; font-size: 13px; font-style: normal; font-variant-ligatures: normal; font-variant-caps: normal; font-weight: 400; letter-spacing: normal; orphans: 2; text-align: start; text-indent: 0px; text-transform: none; widows: 2; word-spacing: 0px; -webkit-text-stroke-width: 0px; white-space: normal; background-color: rgb(34, 37, 42); text-decoration-thickness: initial; text-decoration-style: initial; text-decoration-color: initial;">Todas las tecnologías utilizadas son de código abierto y gratuitas:</p><span style="color: rgb(204, 204, 204); font-family: -apple-system, BlinkMacSystemFont, &quot;Segoe UI&quot;, Roboto, sans-serif; font-size: 13px; font-style: normal; font-variant-ligatures: normal; font-variant-caps: normal; font-weight: 400; letter-spacing: normal; orphans: 2; text-align: start; text-indent: 0px; text-transform: none; widows: 2; word-spacing: 0px; -webkit-text-stroke-width: 0px; white-space: normal; background-color: rgb(34, 37, 42); text-decoration-thickness: initial; text-decoration-style: initial; text-decoration-color: initial; display: inline !important; float: none;"></span><ul style="padding-inline-start: 1.5em; color: rgb(204, 204, 204); font-family: -apple-system, BlinkMacSystemFont, &quot;Segoe UI&quot;, Roboto, sans-serif; font-size: 13px; font-style: normal; font-variant-ligatures: normal; font-variant-caps: normal; font-weight: 400; letter-spacing: normal; orphans: 2; text-align: start; text-indent: 0px; text-transform: none; widows: 2; word-spacing: 0px; -webkit-text-stroke-width: 0px; white-space: normal; background-color: rgb(34, 37, 42); text-decoration-thickness: initial; text-decoration-style: initial; text-decoration-color: initial;"><li>Vue.js: MIT License</li><li>Express.js: MIT License</li><li>PostgreSQL: PostgreSQL License</li><li>Node.js: MIT License</li><li>MercadoPago SDK: Apache License 2.0</li></ul><!--EndFragment-->
+</body>
+</html>
