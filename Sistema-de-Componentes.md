@@ -1,103 +1,126 @@
-## 4. Sistema de Componentes  
-En CapyGaming, los componentes manejan la estructura visual y funcionalidad clave del sistema. El enfoque modular basado en Vue.js permite una separación clara de responsabilidades, facilita la reutilización y mejora la experiencia de desarrollo.  
+# Sistema de Componentes
 
-Cada componente cumple propósitos específicos, como mostrar productos, realizar pagos, manejar formularios de autenticación o navegar por las categorías. A continuación, se presenta un desglose de los componentes más importantes.  
+## Arquitectura de Componentes
 
-### Estructura General de Componentes  
-frontend/src/components/
-<br>├── CarritoModal.vue         # Modal para ver y gestionar productos en el carrito.
-<br>├── CarritoModalPreview.vue  # Vista previa del carrito para ítems seleccionados.
-<br>├── CheckoutForm.vue         # Formulario final de compra.
-<br>├── Home.vue                 # Página principal de la tienda.
-<br>├── NavBar.vue               # Barra de navegación superior.
-<br>├── Productos.vue            # Vista de catálogo de productos.
-<br>├── ExploradorCategorias.vue # Menú lateral para explorar categorías.
-<br>├── FooterPag.vue            # Footer con enlaces e información extra.
-<br>├── Registro.vue             # Formulario de registro de usuarios.
-<br>├── InicioSesion.vue         # Formulario de login.
-<br>├── TerminosYCondiciones.vue # Modal para políticas legales.
+La aplicación cuenta con **34 componentes Vue** organizados en `frontend/src/components/`, diseñados siguiendo principios de modularidad y reutilización.
 
-Nota: Los componentes están diseñados para ser reutilizables y están encapsulados para funcionar de manera independiente.
+## Componentes por Categoría
 
-### 🖥️ Componentes Clave del Proyecto  
-**1. NavBar.vue**  
-El Header/Barra de Navegación permite al usuario moverse fácilmente por las páginas y buscar productos.  
+### Navegación y Layout
 
-🔧 Características:
+| Componente | Descripción | Props Principales |
+|-----------|-------------|------------------|
+| **NavBar.vue** | Barra de navegación superior con búsqueda, categorías, auth y carrito. Responsive con menú hamburguesa en mobile | - |
+| **FooterPag.vue** | Footer con enlaces, información de contacto y carrusel de marcas | - |
+| **Home.vue** | Página principal con carruseles de productos destacados, categorías y ofertas | - |
+| **NotFound.vue** | Página 404 personalizada | - |
 
-* Simple y accesible.  
-* Incluye un cuadro de búsqueda.  
-* Botones de login, registro, carrito, y enlaces directos a secciones claves como "Ofertas" y "Productos".  
+### Carrito y Compra
 
-**2. Home.vue**  
-La página principal muestra secciones destacadas como categorías populares, ofertas limitadas y promociones.
+| Componente | Descripción | Props Principales |
+|-----------|-------------|------------------|
+| **Carrito.vue** | Página completa del carrito con gestión de cantidades y envío | - |
+| **CarritoModal.vue** | Modal flotante del carrito (versión antigua) | `visible`, `carrito` |
+| **CarritoModalPreview.vue** | Preview rápido cuando agregas un producto | `visible`, `carrito`, `ultimoProducto` |
+| **CheckoutForm.vue** | Formulario de checkout con datos de envío y pago | - |
+| **PaymentModal.vue** | Modal con Payment Brick de MercadoPago | `items`, `formData`, `total`, `shippingCost`, `shippingMethod` |
+| **PaymentSuccess.vue** | Página de confirmación de pago exitoso | - |
+| **PaymentFailure.vue** | Página de pago rechazado | - |
+| **PaymentPending.vue** | Página de pago pendiente | - |
 
-Elementos que contiene:  
+### Productos y Catálogo
 
-* Productos destacados.  
-* Categorías con acceso directo.  
-* Sección promocional rotativa (carousel).  
+| Componente | Descripción | Props Principales |
+|-----------|-------------|------------------|
+| **ProductCard.vue** | Tarjeta de producto reutilizable con imagen, precio, stock y botón | `producto`, `showStock` |
+| **ProductoDetalle.vue** | Vista detallada de un producto con galería de imágenes | - |
+| **CatalogoCategoria.vue** | Catálogo filtrado por categoría con sidebar de subcategorías | - |
+| **ResultadosPage.vue** | Resultados de búsqueda con filtros y ordenamiento | - |
+| **Ofertas.vue** | Página de ofertas y descuentos especiales | - |
+| **Marcas.vue** | Carrusel infinito de marcas con scroll automático | - |
 
-**3. Productos.vue**  
-Es el catálogo central donde se muestran los productos de la tienda. Este componente es dinámico y funcional.
+### Autenticación y Usuario
 
-🔧 Características:
+| Componente | Descripción | Props Principales |
+|-----------|-------------|------------------|
+| **AuthModal.vue** | Modal unificado de autenticación con tabs login/registro | `isOpen` |
+| **Registro.vue** | Formulario de registro con validación | - |
+| **InicioSesion.vue** | Formulario de login | - |
+| **RecuperarContra.vue** | Solicitud de recuperación de contraseña por email | - |
+| **RestablecerContra.vue** | Formulario para restablecer contraseña con token | - |
+| **Perfil.vue** | Página de perfil del usuario con edición de datos | - |
+| **MisPedidos.vue** | Historial de pedidos del usuario | - |
+| **DetallePedido.vue** | Detalle completo de un pedido específico | - |
 
-* Visualización limpia en formato grid.  
-* Botones para agregar productos al carrito.  
-* Stock disponible y precio con detalle claro.  
+### Información y Legal
 
-Productos.vue
-<br>├── producto-card (rendereo por producto)
-<br>│     ├── nombre
-<br>│     ├── precio
-<br>│     ├── imagen
-<br>│     ├── stock
-<br>│     ├── botón Agregar al Carrito
+| Componente | Descripción | Props Principales |
+|-----------|-------------|------------------|
+| **QuienesSomos.vue** | Página sobre la empresa | - |
+| **Contacto.vue** | Página de contacto con formulario y mapa | - |
+| **ContactoForm.vue** | Formulario de contacto reutilizable | - |
+| **PreguntasFrecuentes.vue** | FAQ con acordeón de preguntas | - |
+| **TerminosCondiciones.vue** | Términos legales y políticas | - |
 
-**4. CarritoModalPreview.vue**  
-El modal del carrito es una ventana emergente que permite gestionar todos los productos seleccionados antes de proceder al pago.
+### 🔧 Utilidades y Genéricos
 
-🔧 Características:
+| Componente | Descripción | Props Principales |
+|-----------|-------------|------------------|
+| **Modal.vue** | Modal genérico reutilizable | `isOpen`, `title` |
+| **Dropdown.vue** | Dropdown personalizado | `options`, `modelValue` |
 
-* Lista dinámica de productos agregados.  
-* Posibilidad de agregar/eliminar cantidades por producto.  
-* Botón directo para proceder al checkout.  
+## Composables (Hooks)
 
-**5. ExploradorCategorias.vue**  
-El menú lateral de categorías permite a los usuarios filtrar los productos según tipos como Notebooks, Procesadores, Memorias, y más.
+Lógica reutilizable extraída en `src/composables/`:
 
-🔧 Características:
+| Composable | Función |
+|-----------|---------|
+| **useAuth.js** | Gestiona estado de autenticación, login, logout, registro |
+| **usePayment.js** | Maneja flujo de pagos con MercadoPago |
+| **ultimoProducto.js** | Estado compartido del último producto agregado al carrito |
 
-**Jerarquía con opciones principales y subcategorías.**
-**Selección dinámica para organizar los resultados.**
+## Utilidades
 
-**6. CheckoutForm.vue**  
-El formulario de finalización de compra recopila información clave para validar el pedido y realizar el pago.
+Funciones helper en `src/utils/`:
 
-🔧 Características:
+| Archivo | Función |
+|---------|---------|
+| **cartUtils.js** | `addToCart()`, `removeFromCart()`, `getCart()`, `clearCart()` - Gestión del carrito en localStorage |
+| **recentlyViewedUtils.js** | Tracking de productos vistos recientemente |
 
-**Recopila nombre, apellido, dirección y medios de pago.**
-**Integración de pago con MercadoPago.**
-**Valida y guarda la orden en el sistema.**
+## Services (API Clients)
 
-### Relación entre los Componentes
-Los componentes han sido diseñados para funcionar en conjunto y de manera optimizada. Aquí tienes un diagrama simplificado de cómo interactúan:
+Capa de comunicación con el backend en `src/services/`:
 
-App.vue
-<br>├── NavBar.vue                   # Barra de navegación superior
-<br>├── RouterView                   # Carga las vistas principales (Home, Productos)
-<br>│     ├── Home.vue                 # Carga el inicio con secciones dinámicas
-<br>│     ├── productos.vue            # Renderiza catálogo en ruta `/productos`
-<br>│     ├── CarritoModal.vue         # Gestiona productos seleccionados
-<br>├──  Footer.vue                   # Enlace informativo de toda la página
+| Service | Endpoint Base | Métodos |
+|---------|--------------|---------|
+| **authService.js** | `/api/auth` | `login()`, `register()`, `logout()`, `verifyToken()` |
+| **mercadopagoClient.js** | `/api/pagos` | `getPublicKey()`, `createPreference()`, `getPaymentStatus()` |
+| **orderService.js** | `/api/ordenes` | `getOrders()`, `getOrderById()`, `createOrder()` |
+| **userService.js** | `/api/usuarios` | `getUserProfile()`, `updateProfile()`, `changePassword()` |
 
+## Flujo de Componentes Principales
 
-### Ventajas del Sistema Modular de Componentes
-Reutilización: Componentes como producto-card.vue se pueden usar en diferentes vistas sin duplicar lógica.  
-Mantenimiento sencillo: Si un componente necesita ajustes, sus cambios se reflejan automáticamente en todo el sistema.  
-Escalabilidad: Con esta estructura, añadir nuevas funciones o vistas es fácil y organizado.  
+### Flujo de Compra
+Home/Catálogo → ProductCard (click) → ProductoDetalle → CarritoModalPreview → Carrito → CheckoutForm → PaymentModal (MercadoPago) → PaymentSuccess/Failure/Pending
 
-### Resumen Visual de Componentes
-Todos estos componentes trabajan juntos para ofrecer una experiencia fluida y amigable, asegurando que CapyGaming sea un ecommerce eficiente y atractivo:
+### Flujo de Autenticación
+NavBar (click) → AuthModal → InicioSesion/Registro → Perfil → MisPedidos → DetallePedido
 
+### Flujo de Búsqueda
+NavBar (search) → ResultadosPage → ProductCard → ProductoDetalle
+
+## Patrón de Diseño
+
+Seguimos el patrón **Container/Presentational**:
+
+- **Pages (Containers)**: Home, Carrito, Perfil, etc. - Manejan lógica y estado
+- **Components (Presentational)**: ProductCard, Modal, Dropdown - Solo presentación
+
+## Ventajas del Sistema Modular
+
+✅ **Reutilización**: ProductCard se usa en Home, Catálogo, Ofertas, Resultados  
+✅ **Mantenimiento**: Cambios en un componente se reflejan en toda la app  
+✅ **Escalabilidad**: Fácil agregar nuevas funcionalidades  
+✅ **Testing**: Componentes pequeños son más fáciles de testear  
+✅ **Performance**: Code splitting automático con Vite
